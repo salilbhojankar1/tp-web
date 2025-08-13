@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('nat.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    backdrop-filter: blur(3px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    color: #fff;
+    border-radius: 10px;
+    padding: 8px 8px;
+    position: relative;
+    overflow: hidden;
+     
+   
+}
+.wrapper::before{
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 420px;
+    height: 460px;
+    background: linear-gradient(0deg,transparent,transparent,#45f3ff,#45f3ff,#45f3ff);
+    z-index: -1;
+    animation: animate 6s linear infinite;
+    transform-origin: bottom right;
+}
+.wrapper::after{
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 420px;
+    height: 460px;
+    background: linear-gradient(0deg,transparent,transparent,#45f3ff,#45f3ff,#45f3ff);
+    z-index: -1;
+    animation: animate 6s linear infinite;
+    transform-origin: bottom right;
+    animation-delay: -3s;
+}
+.borderline{
+    position: absolute;
+    top: 0;
+    inset: 0;
+}
+.borderline::before{
+      content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 420px;
+    height: 460px;
+    background: linear-gradient(0deg,transparent,transparent,#da4818,#dd6220,#dd6f14);
+    z-index: -1;
+    animation: animate 6s linear infinite;
+    transform-origin: bottom right;
+    animation-delay: -1.5s;
+
+}
+.borderline::after{
+      content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 420px;
+    height: 460px;
+    background: linear-gradient(0deg,transparent,transparent,#da4818,#dd6220,#dd6f14);
+    z-index: -1;
+    animation: animate 6s linear infinite;
+    transform-origin: bottom right;
+    animation-delay: -4.5s;
+
+}
+@keyframes animate{
+
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+.wrapper form{
+    inset: 4px;
+    background: black;
+    backdrop-filter: blur(3px);
+    padding: 50px 40px;
+    border-radius: 8px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+     
+    
+}
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    /* background: rgb(247, 123, 123); */
+    margin: 15px 0;
+    
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: antiquewhite;
+    padding: 20px 45px 20px 20px;
+    
+}
+
+.input-box select{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color:  rgba(255,255,255, .2);
+    padding: 12px 45px 12px 20px;  
+}
+.input-box select:hover{
+    color: antiquewhite;
+}
+ .input-box select option{
+    background-color: #111212;
+ }
+/* .input-box input::placeholder{
+    color: antiquewhite;
+} */
+
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform:translateY(-50%) ;
+    font-size: 20px;
+
+}
+
+.input-box i:hover{
+    color: aqua;
+}
+
+
+
+
+.wrapper .remember-forget{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+    margin-top: 10px;
+}
+
+.remember-forget label input{
+    color: #fff;
+   margin-right: 3px;
+}
+
+.remember-forget a{
+color: #fff;
+text-decoration: none;
+}
+.remember-forget a:hover{
+    text-decoration-line: underline;
+    color: blue;
+    /* transform: translateY(-12%); */
+}
+
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    
+    border: none;
+    outline: none;
+    border-radius: 40px;
+     box-shadow:0 0 10px rgba(14, 71, 163, 0.1) ;
+     font-size: 16px;
+     color: #333;
+     font-weight: 600;
+     transition: 0.5s;
+    position: relative;
+    
+}
+.wrapper .btn:hover{
+    content: '';
+   background: linear-gradient(0deg,transparent,transparent,#45f3ff,#45f3ff,#45f3ff);
+    border:solid #fff ;
+    color: #fff;
+    transform: translateY(-5%);
+
+}   
+
+
+
+.wrapper .register-link{
+    font-size: 14.5px;
+    text-align:center;
+    margin: 20px 0 15px;
+
+}
+
+
+
+.register-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+    color: blue;
+    
+}
